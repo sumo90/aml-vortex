@@ -1,4 +1,4 @@
-from tools.loader import DatasetLoader
+from core.loader import DatasetLoader
 from tools.eda import EDAAnalyzer
 loader = DatasetLoader()
 eda = EDAAnalyzer()
